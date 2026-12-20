@@ -54,18 +54,17 @@
   fill: #f4f4fd;
 }
 
-.subscribe-form {
+.subscribe {
   margin-left: auto;
 }
 
-.subscribe-label {
-  display: block;
+.subscribe-title {
   margin-bottom: 16px;
   font-weight: 500;
   color: #fff;
 }
 
-.subscribe-wrapper {
+.subscribe-form {
   display: flex;
   gap: 24px;
 }

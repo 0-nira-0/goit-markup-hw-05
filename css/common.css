@@ -11,6 +11,7 @@ ul {
 
 ul {
   padding-left: 0;
+  list-style: none;
 }
 
 body {
@@ -45,10 +46,6 @@ body {
   clip: rect(0 0 0 0);
   clip-path: inset(100%);
   margin: -1px;
-}
-
-.list {
-  list-style: none;
 }
 
 .logo {
